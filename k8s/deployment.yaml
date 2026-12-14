@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: demo-react-app
+  namespace: demo-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: demo-react-app
+  template:
+    metadata:
+      labels:
+        app: demo-react-app
+    spec:
+      containers:
+        - name: react-app
+          image: ghcr.io/piyush5527/demo-react-app:latest
+          ports:
+            - containerPort: 80
