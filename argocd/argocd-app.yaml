@@ -7,7 +7,7 @@ spec:
   project: default
   source:
     repoURL: https://github.com/Piyush5527/argocd-gitops.git
-    targetRevision: main
+    targetRevision: HEAD
     path: k8s
   destination:
     server: https://kubernetes.default.svc
