@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: react-app
-          image: ghcr.io/piyush5527/argocd-react-demo:latest
+          image: ghcr.io/piyush5527/argocd-react-demo:1bba3ca91003653ddb16965edd05154befa3b22c
           ports:
             - containerPort: 80
